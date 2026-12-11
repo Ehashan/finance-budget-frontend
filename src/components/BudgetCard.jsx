@@ -13,6 +13,7 @@ const BudgetCard = ({ budget, onEdit, onDelete }) => {
     return () => clearTimeout(t)
   }, [percentage])
 
+
   // Color logic based on usage
   const barColor = isOverBudget
     ? '#ef4444'                                          // red  > 100%
@@ -22,6 +23,7 @@ const BudgetCard = ({ budget, onEdit, onDelete }) => {
     ? '#f59e0b'                                          // amber 50–79%
     : category?.color || '#25a36d'                       // brand < 50%
 
+    
   const statusLabel = isOverBudget
     ? 'Over budget'
     : percentage >= 80

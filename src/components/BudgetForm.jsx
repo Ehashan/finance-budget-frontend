@@ -8,6 +8,7 @@ const MONTHS = [
 const BudgetForm = ({ initial = {}, categories, onSubmit, onCancel, loading }) => {
   const now = new Date()
 
+
   const [form,  setForm]  = useState({
     category: initial.category?._id || initial.category || '',
     amount:   initial.amount   || '',
@@ -17,6 +18,7 @@ const BudgetForm = ({ initial = {}, categories, onSubmit, onCancel, loading }) =
   })
   const [error, setError] = useState('')
 
+  
   // Only show expense categories (budgets are for spending limits)
   const expenseCategories = categories.filter((c) => c.type === 'expense')
 

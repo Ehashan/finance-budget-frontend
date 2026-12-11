@@ -5,6 +5,7 @@ const fmt = (n) => new Intl.NumberFormat('en-US', { style: 'currency', currency:
 const CustomTooltip = ({ active, payload }) => {
   if (!active || !payload?.length) return null
   const d = payload[0]
+
   return (
     <div className="bg-zinc-800 border border-zinc-700 rounded-xl px-3 py-2.5 shadow-xl text-sm">
       <p className="font-medium text-white mb-0.5">{d.name}</p>
@@ -13,6 +14,7 @@ const CustomTooltip = ({ active, payload }) => {
     </div>
   )
 }
+
 
 const CustomLegend = ({ payload }) => (
   <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 mt-3">

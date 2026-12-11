@@ -9,6 +9,7 @@ const navItems = [
   { to: '/categories', label: 'Categories', icon: '⊞' },
 ]
 
+
 const Navbar = () => {
   const { user, logout } = useAuth()
   const navigate = useNavigate()
@@ -18,6 +19,7 @@ const Navbar = () => {
     logout()
     navigate('/login')
   }
+
 
   return (
     <>
@@ -44,6 +46,7 @@ const Navbar = () => {
           onClick={() => setMobileOpen(false)}
         />
       )}
+
 
       {/* Sidebar */}
       <aside
